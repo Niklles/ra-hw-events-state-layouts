@@ -1,0 +1,39 @@
+{
+  "name": "ra-hw-events-state-layouts",
+  "version": "0.0.0",
+  "private": true,
+  "description": "homeworks",
+  "homepage": "https://github.com/Niklles/ra-hw-events-state-layouts#readme",
+  "bugs": {
+    "url": "https://github.com/Niklles/ra-hw-events-state-layouts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/Niklles/ra-hw-events-state-layouts.git"
+  },
+  "license": "ISC",
+  "author": "Niklles",
+  "type": "module",
+  "main": "main.jsx",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint . --report-unused-disable-directives --max-warnings 0",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@material/web": "^1.5.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react": "^7.34.2",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "eslint-plugin-react-refresh": "^0.4.7",
+    "vite": "^5.3.1"
+  }
+}
